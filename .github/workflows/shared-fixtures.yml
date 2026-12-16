@@ -3,7 +3,7 @@ name: Shared mailbox fixtures
 on:
   push:
     branches:
-      - main
+      - mbox
       - D
       - Agda
       - Grease

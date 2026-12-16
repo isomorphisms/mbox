@@ -3,7 +3,7 @@ name: Cross-language mailbox matrix
 on:
   push:
     branches:
-      - main
+      - mbox
     paths:
       - "fixtures/**"
       - "tests/conformance/**"
@@ -18,7 +18,7 @@ jobs:
   matrix:
     runs-on: ubuntu-24.04
     steps:
-      - name: Check out exact main revision
+      - name: Check out exact mbox revision
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           fetch-depth: 0
